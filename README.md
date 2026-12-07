@@ -148,8 +148,6 @@ See `docs/SECURITY_MAPPING.md` and `research/threat_model.md`.
   `test-guard`, `TestSeal`, and `Skylos done` already detect deleted, skipped, or
   weakened tests. Those collisions were resolved before this concept was chosen.
   Verified sources are in `research/prior_art.md` and `docs/DECISIONS.md`.
-- Not a promise about GitHub stars. 100k+ stars is a tail event and a weak utility
-  proxy. The project optimizes for a reproducible 30-second result.
 
 ## Development
 
